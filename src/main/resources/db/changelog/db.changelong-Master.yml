@@ -1,0 +1,3 @@
+databaseChangeLong:
+  - includeAll:
+      path: db/changelog/migrations
